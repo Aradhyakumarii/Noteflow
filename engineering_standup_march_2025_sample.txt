@@ -1,0 +1,24 @@
+Engineering Standup — RAG Pipeline
+March 18, 2025
+
+Attendees: Marcus Webb, Priya Patel, Alex Kim (DevOps)
+
+Marcus completed the Whisper GPU worker deployment. Throughput is 12 concurrent 30-minute files on a single A10G. Error rate is below 0.5% after fixing a timeout on files over 90 minutes.
+
+Priya finished the RAG evaluation rubric with five dimensions: factual accuracy, action-item completeness, decision coverage, conciseness, and citation quality. Initial GPT-4 summaries scored 4.2/5 average across 25 test transcripts.
+
+Alex configured ChromaDB persistence on a shared volume with nightly backups. Vector store currently holds 847 chunks across 14 indexed transcripts from the internal pilot.
+
+Blockers:
+- OpenAI rate limits during batch runs of 50+ files. Alex is requesting a tier upgrade.
+
+Decisions:
+- Implement exponential backoff and batch size cap of 20 for embedding calls.
+- Add /stats and /health endpoints before partner API handoff.
+
+Action items:
+- Priya: Run full eval on 100-transcript batch by March 25.
+- Alex: Submit rate limit increase request today.
+- Marcus: Add retry logic to embedding service by March 20.
+
+Next standup: March 20, 9:00 AM.

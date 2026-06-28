@@ -1,0 +1,24 @@
+Pilot Retrospective — Edge-Pro Link
+April 2, 2025
+
+Attendees: Sarah Chen, James Okafor, Priya Patel, Edge-Pro stakeholders (Dana Liu, Tom Reyes)
+
+Sarah presented pilot results. Across 112 meeting transcripts processed through NoteFlow Edge-Pro Link, average manual review time dropped from 38 minutes to 11 minutes per meeting — a 71% reduction. All three pilot customers confirmed they would adopt the tool for Q2.
+
+Priya shared quality metrics. RAG query accuracy on partner-provided test questions reached 87%. Summary action-item recall was 91% when compared against human-labeled ground truth.
+
+Dana requested export of summaries to Edge-Pro's CRM workflow. James agreed to scope a webhook integration for v1.1.
+
+Tom asked about multilingual support. Priya noted Whisper handles 12 languages in the pilot set; GPT-4 summaries remain English-only for MVP.
+
+Decisions:
+1. Declare pilot successful and proceed to general availability May 1.
+2. Prioritize CRM webhook for v1.1 (target April 20).
+3. Defer multilingual summaries to v2.
+
+Action items:
+- James: Draft GA rollout plan by April 5.
+- Priya: Document API usage guide for Edge-Pro engineers.
+- Sarah: Present ROI analysis to leadership on April 8.
+
+Meeting closed at 3:15 PM.

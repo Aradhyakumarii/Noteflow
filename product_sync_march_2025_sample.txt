@@ -1,0 +1,29 @@
+Product Sync — Edge-Pro Integration
+March 12, 2025
+
+Attendees: Sarah Chen (PM), Marcus Webb (Engineering Lead), Priya Patel (NLP), James Okafor (Edge-Pro Partner Liaison)
+
+Sarah opened the meeting by reviewing Q1 goals for the NoteFlow Edge-Pro Link initiative. The primary objective is to reduce manual meeting review time across partner onboarding calls by at least 60% before end of Q2.
+
+Marcus reported that the Whisper transcription pipeline is stable on base and small models. Latency for a 45-minute call averages 4.2 minutes on a GPU instance. He proposed moving chunk overlap from 32 to 64 tokens after A/B testing showed improved retrieval recall on action-item queries.
+
+Priya presented embedding benchmark results. text-embedding-3-small achieved 0.89 nDCG@5 on their labeled set of 120 meeting queries. She recommended staying on the small model for cost efficiency given projected volume of 100+ transcripts per month.
+
+James shared feedback from three Edge-Pro pilot customers. All cited action-item extraction and decision tracking as top priorities. One customer noted that speaker diarization would be a future enhancement but is not blocking for MVP.
+
+Key decisions:
+1. Ship MVP with Whisper base, 512-token chunks, 64-token overlap, and GPT-4 summaries.
+2. Deploy batch ingestion endpoint for partner-uploaded .txt and .mp3 files.
+3. Target 70% reduction in manual review time as the success metric for the pilot.
+
+Action items:
+- Marcus: Deploy GPU worker for Whisper by March 20.
+- Priya: Finalize RAG prompt templates and evaluation rubric by March 18.
+- James: Schedule pilot review with Edge-Pro stakeholders on April 1.
+- Sarah: Update roadmap doc and share with leadership by March 15.
+
+Follow-ups:
+- Evaluate GPT-4o mini for summary generation cost savings in April.
+- Discuss speaker diarization scope for v2 in next architecture review.
+
+Meeting adjourned at 10:47 AM.
